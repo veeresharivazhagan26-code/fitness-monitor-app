@@ -1,0 +1,5 @@
+{
+  "name": "FitTrack AI",
+  "description": "A production-ready fitness monitoring application with AI coaching, real-time workout rooms, and gamified challenges.",
+  "requestFramePermissions": ["microphone", "camera", "geolocation"]
+}
